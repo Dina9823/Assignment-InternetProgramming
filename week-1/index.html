@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phoenix Hackathon 2026 — Register Now | Kathmandu</title>
+  <meta name="description" content="Join Phoenix Hackathon 2026 in Kathmandu. A 48-hour coding marathon for students and builders. Register for free and build something amazing.">
+  <meta property="og:title" content="Phoenix Hackathon 2026 — Register Now">
+  <meta property="og:description" content="Join Phoenix Hackathon 2026 in Kathmandu. A 48-hour coding marathon for students and builders. Register for free and build something amazing.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&amp;h=630&amp;fit=crop">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a2332;
+      --surface-alt: #243044;
+      --accent: #ff6b35;
+      --accent-soft: #ff8c5a;
+      --text: #f0f4f8;
+      --muted: #9fb0c3;
+      --border: #2e3d52;
+      --success: #3dd68c;
+      --focus: #5b9fd4;
+      --font-display: "Segoe UI", system-ui, sans-serif;
+      --font-body: "Segoe UI", system-ui, sans-serif;
+      --radius: 10px;
+      --space: 1.25rem;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 80% 50% at 10% -10%, rgba(255, 107, 53, 0.18), transparent 55%),
+        radial-gradient(ellipse 60% 40% at 90% 0%, rgba(91, 159, 212, 0.12), transparent 50%),
+        var(--bg);
+      min-height: 100vh;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      padding: 0.75rem 1.25rem;
+      background: var(--accent);
+      color: #111;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 0 0 var(--radius) 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    header {
+      padding: 1.5rem clamp(1rem, 4vw, 3rem) 0;
+    }
+
+    header > p {
+      margin: 0 0 0.35rem;
+      color: var(--accent-soft);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      font-family: var(--font-display);
+    }
+
+    header > p.tagline {
+      color: var(--muted);
+      text-transform: none;
+      letter-spacing: normal;
+      font-weight: 400;
+      font-size: 1.1rem;
+      max-width: 40rem;
+      margin-bottom: 1.25rem;
+    }
+
+    nav {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.65rem 1rem;
+      margin-top: 0.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--accent-soft);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      padding: 1.75rem clamp(1rem, 4vw, 3rem) 3rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 900px) {
+      main {
+        grid-template-columns: 1.4fr 0.9fr;
+        align-items: start;
+      }
+
+      main > section:first-of-type {
+        grid-column: 1;
+      }
+
+      main > aside {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+      }
+
+      main > section#register {
+        grid-column: 1;
+      }
+    }
+
+    section,
+    aside,
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: calc(var(--radius) + 2px);
+      padding: clamp(1.1rem, 3vw, 1.75rem);
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.45rem;
+      color: var(--accent-soft);
+    }
+
+    h3 {
+      margin: 1.25rem 0 0.6rem;
+      font-size: 1.15rem;
+    }
+
+    p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+
+    .meta-list {
+      list-style: none;
+      margin: 0 0 1.25rem;
+      padding: 0;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .meta-list li {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.75rem;
+      padding: 0.65rem 0.85rem;
+      background: var(--surface-alt);
+      border-radius: var(--radius);
+    }
+
+    .meta-list strong {
+      color: var(--text);
+      min-width: 4.5rem;
+    }
+
+    time {
+      color: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    figure {
+      margin: 0 0 1.5rem;
+      padding: 0;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    figcaption {
+      margin-top: 0.65rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    details {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.75rem 1rem;
+      margin-bottom: 0.65rem;
+      background: var(--surface-alt);
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 650;
+      color: var(--text);
+    }
+
+    details[open] summary {
+      margin-bottom: 0.5rem;
+      color: var(--accent-soft);
+    }
+
+    details p {
+      margin-bottom: 0;
+    }
+
+    aside h2 {
+      font-size: 1.25rem;
+    }
+
+    aside ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      color: var(--muted);
+    }
+
+    aside li {
+      margin-bottom: 0.55rem;
+    }
+
+    event-badge {
+      display: block;
+      margin: 1.25rem 0 0.25rem;
+    }
+
+    form {
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    .form-row {
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    label {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .hint {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"] {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+    }
+
+    input:invalid:not(:placeholder-shown):not(:focus) {
+      border-color: #e85d5d;
+    }
+
+    fieldset {
+      margin: 0;
+      padding: 0.9rem 1rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface-alt);
+    }
+
+    legend {
+      padding: 0 0.4rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin-top: 0.35rem;
+    }
+
+    .radio-group label {
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      cursor: pointer;
+    }
+
+    .terms {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+    }
+
+    .terms label {
+      font-weight: 500;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.25rem;
+    }
+
+    button {
+      font: inherit;
+      font-weight: 700;
+      padding: 0.75rem 1.4rem;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+    }
+
+    button[type="submit"] {
+      background: var(--accent);
+      color: #111;
+    }
+
+    button[type="submit"]:hover {
+      background: var(--accent-soft);
+    }
+
+    button[type="reset"] {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    button[type="reset"]:hover {
+      border-color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem clamp(1rem, 4vw, 3rem) 2rem;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    footer p {
+      margin: 0.35rem 0;
+    }
+
+    footer a {
+      color: var(--accent-soft);
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <p>Student Builders · Kathmandu</p>
+    <h1>Phoenix Hackathon 2026</h1>
+    <p class="tagline">A 48-hour coding marathon where ideas take flight. Build, ship, and compete with fellow creators across Nepal.</p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#sidebar">Highlights</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">Event details</h2>
+
+      <ul class="meta-list">
+        <li>
+          <strong>Event</strong>
+          <span>Phoenix Hackathon 2026</span>
+        </li>
+        <li>
+          <strong>Date</strong>
+          <time datetime="2026-04-18">18–19 April 2026</time>
+        </li>
+        <li>
+          <strong>Venue</strong>
+          <span>Innovation Hub, Pulchowk Campus, Lalitpur</span>
+        </li>
+      </ul>
+
+      <article aria-labelledby="desc-heading">
+        <h3 id="desc-heading">About the hackathon</h3>
+        <p>
+          Phoenix Hackathon is a free, student-focused weekend of building real products.
+          Form a team of up to four, pick a track (web, mobile, AI, or social impact), and
+          turn your idea into a working demo before the final pitch. Mentors, meals, and
+          swag are included — bring your laptop and curiosity.
+        </p>
+      </article>
+
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&amp;h=700&amp;fit=crop"
+          width="1200"
+          height="700"
+          alt="Developers collaborating around laptops at a night-time hackathon venue">
+        <figcaption>Teams collaborating during a previous Phoenix Hackathon weekend.</figcaption>
+      </figure>
+
+      <section id="faq" aria-labelledby="faq-heading">
+        <h3 id="faq-heading">Frequently asked questions</h3>
+
+        <details>
+          <summary>Who can participate?</summary>
+          <p>Any student aged 16 or older currently enrolled in a college or university in Nepal can register. Beginners are welcome.</p>
+        </details>
+
+        <details>
+          <summary>Do I need a team before registering?</summary>
+          <p>No. You can register solo and join a team-matching session on day one, or arrive with a team of up to four people.</p>
+        </details>
+
+        <details>
+          <summary>Is there a registration fee?</summary>
+          <p>Registration is free. Limited seats are available, so submit early. Food and a Phoenix T-shirt are provided for confirmed participants.</p>
+        </details>
+      </section>
+    </section>
+
+    <aside id="sidebar" aria-labelledby="sidebar-heading">
+      <h2 id="sidebar-heading">Weekend highlights</h2>
+      <ul>
+        <li>48 hours of uninterrupted building time</li>
+        <li>Mentor hours with industry engineers</li>
+        <li>Tracks: Web, Mobile, AI, Social Impact</li>
+        <li>Prizes for top three demos and best beginner project</li>
+        <li>Networking with peers from colleges across Nepal</li>
+      </ul>
+      <event-badge
+        event="Phoenix Hackathon"
+        year="2026"
+        location="Kathmandu">
+      </event-badge>
+    </aside>
+
+    <section id="register" aria-labelledby="register-heading">
+      <h2 id="register-heading">Registration form</h2>
+      <p>Fill in your details below. All fields marked as required must be completed before you can submit.</p>
+
+      <form action="#" method="post">
+        <p class="form-row">
+          <label for="full-name">Full name</label>
+          <input
+            type="text"
+            id="full-name"
+            name="full-name"
+            required
+            minlength="3"
+            autocomplete="name"
+            placeholder="e.g. Sita Sharma">
+          <span class="hint">At least 3 characters.</span>
+        </p>
+
+        <p class="form-row">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            autocomplete="email"
+            placeholder="you@college.edu.np">
+        </p>
+
+        <p class="form-row">
+          <label for="mobile">Mobile (Nepal)</label>
+          <input
+            type="tel"
+            id="mobile"
+            name="mobile"
+            required
+            pattern="9[78][0-9]{8}"
+            inputmode="numeric"
+            autocomplete="tel"
+            placeholder="98XXXXXXXX"
+            title="Enter a 10-digit Nepali mobile number starting with 97 or 98">
+          <span class="hint">10 digits starting with 97 or 98.</span>
+        </p>
+
+        <p class="form-row">
+          <label for="dob">Date of birth</label>
+          <input
+            type="date"
+            id="dob"
+            name="dob"
+            required
+            max="2010-12-11"
+            title="You must be at least 16 years old">
+          <span class="hint">You must be 16 or older (born on or before 11 Dec 2010).</span>
+        </p>
+
+        <p class="form-row">
+          <label for="college">College</label>
+          <input
+            type="text"
+            id="college"
+            name="college"
+            list="college-list"
+            required
+            autocomplete="organization"
+            placeholder="Select or type your college">
+          <datalist id="college-list">
+            <option value="Pulchowk Campus, IOE"></option>
+            <option value="Kathmandu University"></option>
+            <option value="Tribhuvan University - Central Campus"></option>
+            <option value="Nepal College of Information Technology (NCIT)"></option>
+            <option value="Islington College"></option>
+          </datalist>
+        </p>
+
+        <fieldset>
+          <legend>T-shirt size</legend>
+          <p class="radio-group">
+            <label><input type="radio" name="tshirt" value="S" required> S</label>
+            <label><input type="radio" name="tshirt" value="M"> M</label>
+            <label><input type="radio" name="tshirt" value="L"> L</label>
+            <label><input type="radio" name="tshirt" value="XL"> XL</label>
+          </p>
+        </fieldset>
+
+        <p class="terms">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the event code of conduct and confirm that my details are accurate.</label>
+        </p>
+
+        <p class="actions">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Phoenix Hackathon. Built for Unit 1 — Event Registration Page.</p>
+    <p>Contact: <a href="mailto:hello@phoenixhackathon.np">hello@phoenixhackathon.np</a></p>
+  </footer>
+
+  <script>
+    class EventBadge extends HTMLElement {
+      constructor() {
+        super();
+        const shadow = this.attachShadow({ mode: "open" });
+
+        const eventName = this.getAttribute("event") || "Event";
+        const year = this.getAttribute("year") || "";
+        const location = this.getAttribute("location") || "";
+
+        shadow.innerHTML = `
+          <style>
+            :host {
+              display: block;
+            }
+            .badge {
+              display: grid;
+              gap: 0.35rem;
+              justify-items: center;
+              text-align: center;
+              padding: 1.1rem 1rem;
+              border-radius: 12px;
+              border: 1px dashed #ff8c5a;
+              background:
+                linear-gradient(145deg, rgba(255, 107, 53, 0.18), rgba(36, 48, 68, 0.9));
+              color: #f0f4f8;
+              font-family: "Segoe UI", system-ui, sans-serif;
+            }
+            .mark {
+              width: 52px;
+              height: 52px;
+              border-radius: 50%;
+              display: grid;
+              place-items: center;
+              font-weight: 800;
+              font-size: 1.35rem;
+              color: #111;
+              background: #ff6b35;
+              box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.25);
+            }
+            .title {
+              margin: 0.35rem 0 0;
+              font-size: 1.05rem;
+              font-weight: 750;
+            }
+            .meta {
+              margin: 0;
+              font-size: 0.9rem;
+              color: #9fb0c3;
+            }
+          </style>
+          <aside class="badge" aria-label="Event badge">
+            <span class="mark" aria-hidden="true">P</span>
+            <p class="title">${eventName} ${year}</p>
+            <p class="meta">${location}</p>
+          </aside>
+        `;
+      }
+    }
+
+    customElements.define("event-badge", EventBadge);
+  </script>
+</body>
+</html>
