@@ -1,0 +1,13 @@
+{
+  "name": "course-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive Course Showcase — Web Components + SCSS (Unit 2)",
+  "scripts": {
+    "sass": "sass scss/main.scss css/main.css --style=expanded --no-source-map",
+    "sass:watch": "sass --watch scss/main.scss:css/main.css --style=expanded --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.85.0"
+  }
+}

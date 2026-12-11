@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon College — Course Showcase</title>
+  <meta name="description" content="Explore bachelor and master programmes at Horizon College of Technology.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="u-sr-only" href="#courses">Skip to courses</a>
+
+  <header class="header">
+    <div class="header__bar">
+      <a class="header__brand" href="index.html">
+        <span class="header__logo" aria-hidden="true">HC</span>
+        <p class="header__title">Horizon College</p>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link nav__link--active" href="index.html">Courses</a>
+        <a class="nav__link" href="#events">Events</a>
+        <a class="nav__link" href="contact-tailwind.html">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+          <span class="theme-toggle__icon" data-theme-icon aria-hidden="true">☾</span>
+          <span data-theme-label>Dark mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="l-main">
+    <section class="hero is-fading-in" aria-labelledby="hero-title">
+      <span class="hero__eyebrow">Academic programmes</span>
+      <h1 class="hero__title" id="hero-title">Courses built for tomorrow’s builders</h1>
+      <p class="hero__text">
+        Browse six programmes at Horizon College of Technology — from bachelor degrees
+        to specialised master’s pathways in computing and business.
+      </p>
+      <div class="hero__media">
+        <img
+          src="https://picsum.photos/seed/horizon-campus/1400/600"
+          alt="Students walking across a college campus"
+          width="1400"
+          height="600"
+        >
+      </div>
+    </section>
+
+    <section class="l-section" id="courses" aria-labelledby="courses-title">
+      <h2 class="l-section__title" id="courses-title">
+        Our courses
+        <span class="badge badge--new">New</span>
+      </h2>
+      <p class="l-section__lead">
+        Filter by level or explore all programmes. Each card is a custom
+        <code>&lt;course-card&gt;</code> web component with Shadow DOM styles.
+      </p>
+
+      <div class="filter" role="group" aria-label="Filter courses by level">
+        <span class="filter__label">Filter:</span>
+        <ul class="filter__list">
+          <li>
+            <button class="filter__btn is-active" type="button" data-filter="all">All</button>
+          </li>
+          <li>
+            <button class="filter__btn" type="button" data-filter="bachelor">Bachelor</button>
+          </li>
+          <li>
+            <button class="filter__btn" type="button" data-filter="master">Master</button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="l-courses">
+        <course-card
+          title="BCA"
+          duration="4 years"
+          level="Bachelor"
+          badge="New"
+          image="https://picsum.photos/seed/bca-course/800/500"
+        >
+          <p>Bachelor of Computer Applications covering programming, databases, web and software engineering foundations.</p>
+        </course-card>
+
+        <course-card
+          title="MCS"
+          duration="2 years"
+          level="Master"
+          image="https://picsum.photos/seed/mcs-course/800/500"
+        >
+          <p>Master of Computer Science focused on advanced algorithms, systems design, AI and research practice.</p>
+        </course-card>
+
+        <course-card
+          title="MBA"
+          duration="2 years"
+          level="Master"
+          image="https://picsum.photos/seed/mba-course/800/500"
+        >
+          <p>Master of Business Administration with tracks in strategy, finance, leadership and digital enterprise.</p>
+        </course-card>
+
+        <course-card
+          title="BIT"
+          duration="4 years"
+          level="Bachelor"
+          image="https://picsum.photos/seed/bit-course/800/500"
+        >
+          <p>Bachelor of Information Technology blending networking, cybersecurity, cloud and applied development.</p>
+        </course-card>
+
+        <course-card
+          title="MSc IT"
+          duration="2 years"
+          level="Master"
+          badge="New"
+          image="https://picsum.photos/seed/mscit-course/800/500"
+        >
+          <p>Master of Science in IT for professionals advancing into architecture, data platforms and enterprise systems.</p>
+        </course-card>
+
+        <course-card
+          title="BBA"
+          duration="4 years"
+          level="Bachelor"
+          image="https://picsum.photos/seed/bba-course/800/500"
+        >
+          <p>Bachelor of Business Administration covering marketing, accounting, entrepreneurship and organisational behaviour.</p>
+        </course-card>
+      </div>
+    </section>
+
+    <section class="l-section" id="events" aria-labelledby="events-title">
+      <h2 class="l-section__title" id="events-title">Upcoming events</h2>
+      <p class="l-section__lead">
+        Campus sessions for prospective students. The same section is rebuilt with Tailwind on the Contact page for comparison.
+      </p>
+
+      <div class="events">
+        <ul class="events__list">
+          <li class="events__item">
+            <span class="events__date">12 Apr</span>
+            <div>
+              <h3 class="events__name">Open Day — Computing Lab Tour</h3>
+              <p class="events__desc">Tour our labs, meet faculty, and try a short coding workshop for school leavers.</p>
+            </div>
+          </li>
+          <li class="events__item">
+            <span class="events__date">28 Apr</span>
+            <div>
+              <h3 class="events__name">MBA Info Evening</h3>
+              <p class="events__desc">Hear from alumni about careers after MBA and ask admissions about scholarships.</p>
+            </div>
+          </li>
+          <li class="events__item">
+            <span class="events__date">10 May</span>
+            <div>
+              <h3 class="events__name">Postgraduate Research Fair</h3>
+              <p class="events__desc">Explore MCS and MSc IT research themes with supervisors and current students.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="l-footer">
+    <div class="l-footer__inner">
+      <p>Horizon College of Technology · Course Showcase · Unit 2 Web Components</p>
+      <p><a href="contact-tailwind.html">Contact page (Tailwind version)</a></p>
+    </div>
+  </footer>
+
+  <script src="js/course-card.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

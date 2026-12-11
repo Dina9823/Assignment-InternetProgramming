@@ -1,0 +1,29 @@
+@use "../abstracts/mixins" as *;
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+
+  &__link {
+    text-decoration: none;
+    padding: 0.4rem 0.75rem;
+    border-radius: var(--radius-sm);
+    color: var(--color-muted);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+
+    @include focus-ring;
+
+    &:hover {
+      color: var(--color-text);
+      background: var(--color-accent-soft);
+    }
+
+    &--active {
+      color: var(--color-accent);
+      background: var(--color-accent-soft);
+    }
+  }
+}
