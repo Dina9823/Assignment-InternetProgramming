@@ -1,0 +1,17 @@
+{
+  "name": "student-result-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student Result Portal — HTML5, SCSS, ES6+ and TypeScript (Units 1 to 3)",
+  "scripts": {
+    "sass": "sass scss/main.scss css/main.css --style=expanded --no-source-map",
+    "sass:watch": "sass --watch scss/main.scss:css/main.css --style=expanded --no-source-map",
+    "ts": "tsc",
+    "ts:watch": "tsc --watch",
+    "build": "npm run sass && npm run ts"
+  },
+  "devDependencies": {
+    "sass": "^1.85.0",
+    "typescript": "^5.7.0"
+  }
+}

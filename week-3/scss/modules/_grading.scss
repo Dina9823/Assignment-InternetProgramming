@@ -1,0 +1,25 @@
+@use "../abstracts/mixins" as *;
+
+.grading {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: center;
+
+  @include respond(tablet) {
+    grid-template-columns: 1fr 1.4fr;
+  }
+
+  &__image {
+    width: 100%;
+    border-radius: var(--radius-md);
+  }
+
+  &__list {
+    margin: 0;
+    padding-left: 1.2rem;
+  }
+
+  &__item {
+    margin-bottom: var(--space-xs);
+  }
+}

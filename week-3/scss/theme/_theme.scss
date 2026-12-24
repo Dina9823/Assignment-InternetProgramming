@@ -1,0 +1,54 @@
+@use "sass:meta";
+@use "../abstracts/variables" as *;
+
+:root {
+  color-scheme: light;
+
+  --color-bg: #{$color-bg};
+  --color-surface: #{$color-surface};
+  --color-text: #{$color-text};
+  --color-muted: #{$color-muted};
+  --color-accent: #{$color-accent};
+  --color-accent-soft: #{$color-accent-soft};
+  --color-on-accent: #{$color-on-accent};
+  --color-border: #{$color-border};
+  --color-field: #{$color-field};
+  --color-shadow: #{$color-shadow};
+  --color-pass: #{$color-pass};
+  --color-pass-soft: #{$color-pass-soft};
+  --color-fail: #{$color-fail};
+  --color-fail-soft: #{$color-fail-soft};
+
+  --space-xs: #{$space-xs};
+  --space-sm: #{$space-sm};
+  --space-md: #{$space-md};
+  --space-lg: #{$space-lg};
+  --space-xl: #{$space-xl};
+
+  --radius-sm: #{$radius-sm};
+  --radius-md: #{$radius-md};
+  --radius-lg: #{$radius-lg};
+
+  // inspect() keeps the quotes, which "Source Sans 3" needs because of the number
+  --font-display: #{meta.inspect($font-display)};
+  --font-body: #{meta.inspect($font-body)};
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg: #{$color-bg-dark};
+  --color-surface: #{$color-surface-dark};
+  --color-text: #{$color-text-dark};
+  --color-muted: #{$color-muted-dark};
+  --color-accent: #{$color-accent-dark};
+  --color-accent-soft: #{$color-accent-soft-dark};
+  --color-on-accent: #{$color-on-accent-dark};
+  --color-border: #{$color-border-dark};
+  --color-field: #{$color-field-dark};
+  --color-shadow: #{$color-shadow-dark};
+  --color-pass: #{$color-pass-dark};
+  --color-pass-soft: #{$color-pass-soft-dark};
+  --color-fail: #{$color-fail-dark};
+  --color-fail-soft: #{$color-fail-soft-dark};
+}

@@ -1,0 +1,29 @@
+.result {
+  scroll-margin-top: var(--space-md);
+
+  &__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-sm) var(--space-md);
+    margin-bottom: var(--space-md);
+  }
+
+  &__title {
+    margin-bottom: 0.25rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    overflow-wrap: anywhere;
+
+    // Focused by JavaScript only, so it is not a control that needs a ring
+    &:focus {
+      outline: none;
+    }
+  }
+
+  &__meta {
+    margin: 0;
+    color: var(--color-muted);
+    overflow-wrap: anywhere;
+  }
+}

@@ -1,0 +1,46 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--space-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 0.2rem 0.5rem var(--color-shadow);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+
+  &:hover {
+    transform: translateY(-0.4rem);
+    box-shadow: 0 0.9rem 1.6rem var(--color-shadow);
+  }
+
+  &__code {
+    margin: 0 0 0.25rem;
+    color: var(--color-muted);
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
+
+  &__title {
+    font-size: 1.2rem;
+  }
+
+  // Pushes marks and badge down, so they line up across a row
+  &__marks {
+    margin: auto 0 var(--space-xs);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  &__full {
+    color: var(--color-muted);
+    font-size: 1rem;
+    font-weight: 400;
+  }
+
+  &--overall {
+    background: var(--color-accent-soft);
+    border-color: var(--color-accent);
+  }
+}

@@ -1,0 +1,28 @@
+@use "../abstracts/mixins" as *;
+
+.hero {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: center;
+
+  @include respond(tablet) {
+    grid-template-columns: 1.2fr 1fr;
+  }
+
+  &__title {
+    font-size: clamp(1.85rem, 5vw, 2.75rem);
+  }
+
+  &__text {
+    color: var(--color-muted);
+    max-width: 34rem;
+    margin-bottom: 0;
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+  }
+}

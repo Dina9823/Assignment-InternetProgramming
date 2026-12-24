@@ -1,0 +1,26 @@
+.is-hidden {
+  display: none !important;
+}
+
+.is-error {
+  color: var(--color-fail) !important;
+  font-weight: 600;
+}
+
+// For people who turn off motion in their system settings.
+// The spinner keeps turning because it shows that something is loading.
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card,
+  .btn,
+  .theme-toggle {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}
