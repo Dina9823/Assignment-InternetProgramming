@@ -1,0 +1,52 @@
+@use "../abstracts/mixins" as *;
+
+.events {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: 0 0.5rem 1.25rem var(--color-shadow);
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-md);
+  }
+
+  &__item {
+    display: grid;
+    gap: var(--space-xs);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+
+    &:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    @include respond(tablet) {
+      grid-template-columns: 6rem 1fr;
+      gap: var(--space-md);
+      align-items: start;
+    }
+  }
+
+  &__date {
+    font-weight: 700;
+    color: var(--color-accent);
+    font-size: 0.9rem;
+  }
+
+  &__name {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+  }
+
+  &__desc {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 0.95rem;
+  }
+}

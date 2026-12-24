@@ -1,0 +1,36 @@
+@use "../abstracts/variables" as *;
+
+:root {
+  --color-bg: #{$color-bg};
+  --color-surface: #{$color-surface};
+  --color-text: #{$color-text};
+  --color-muted: #{$color-muted};
+  --color-accent: #{$color-accent};
+  --color-accent-soft: #{$color-accent-soft};
+  --color-border: #{$color-border};
+  --color-shadow: #{$color-shadow};
+
+  --space-xs: #{$space-xs};
+  --space-sm: #{$space-sm};
+  --space-md: #{$space-md};
+  --space-lg: #{$space-lg};
+  --space-xl: #{$space-xl};
+
+  --radius-sm: #{$radius-sm};
+  --radius-md: #{$radius-md};
+  --radius-lg: #{$radius-lg};
+
+  --font-display: #{$font-display};
+  --font-body: #{$font-body};
+}
+
+[data-theme="dark"] {
+  --color-bg: #{$color-bg-dark};
+  --color-surface: #{$color-surface-dark};
+  --color-text: #{$color-text-dark};
+  --color-muted: #{$color-muted-dark};
+  --color-accent: #{$color-accent-dark};
+  --color-accent-soft: #{$color-accent-soft-dark};
+  --color-border: #{$color-border-dark};
+  --color-shadow: #{$color-shadow-dark};
+}
